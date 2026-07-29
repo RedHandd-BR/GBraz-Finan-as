@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GBraz Finanças</title>
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+    <h1>💰 GBraz Finanças</h1>
+    <p>Controle Financeiro Pessoal</p>
+</header>
+
+<section class="cards">
+
+    <div class="card entrada">
+        <span>Entradas</span>
+        <h2 id="totalEntradas">R$ 0,00</h2>
+    </div>
+
+    <div class="card saida">
+        <span>Saídas</span>
+        <h2 id="totalSaidas">R$ 0,00</h2>
+    </div>
+
+    <div class="card saldo">
+        <span>Saldo</span>
+        <h2 id="saldoTotal">R$ 0,00</h2>
+    </div>
+
+</section>
+
+<section class="cadastro">
+
+<h2>Novo lançamento</h2>
+
+<div class="linha">
+
+<select id="tipo">
+<option value="entrada">💰 Entrada</option>
+<option value="saida">💸 Saída</option>
+</select>
+
+<select id="categoria">
+
+<option>Salário</option>
+<option>Mercado</option>
+<option>Combustível</option>
+<option>Casa</option>
+<option>Lazer</option>
+<option>Restaurante</option>
+<option>Saúde</option>
+<option>Investimento</option>
+<option>Outros</option>
+
+</select>
+
+</div>
+
+<input
+id="descricao"
+type="text"
+placeholder="Descrição">
+
+<input
+id="valor"
+type="number"
+placeholder="Valor">
+
+<input
+id="data"
+type="date">
+
+<button id="btnAdicionar">
+Adicionar lançamento
+</button>
+
+</section>
+
+<section class="pesquisa">
+
+<h2>Pesquisar</h2>
+
+<input
+id="pesquisa"
+type="text"
+placeholder="Pesquisar descrição...">
+
+<div class="filtros">
+
+<select id="filtroTipo">
+<option value="">Todos</option>
+<option value="entrada">Entradas</option>
+<option value="saida">Saídas</option>
+</select>
+
+<select id="filtroCategoria">
+
+<option value="">Todas categorias</option>
+
+<option>Salário</option>
+<option>Mercado</option>
+<option>Combustível</option>
+<option>Casa</option>
+<option>Lazer</option>
+<option>Restaurante</option>
+<option>Saúde</option>
+<option>Investimento</option>
+<option>Outros</option>
+
+</select>
+
+</div>
+
+</section>
+
+<section class="lista">
+
+<h2>Lançamentos</h2>
+
+<div id="listaLancamentos">
+
+<p class="vazio">
+Nenhum lançamento cadastrado.
+</p>
+
+</div>
+
+</section>
+
+<section class="acoes">
+
+<button id="exportar">
+Exportar Backup
+</button>
+
+<button id="importar">
+Importar Backup
+</button>
+
+<input
+type="file"
+id="arquivoBackup"
+hidden>
+
+</section>
+
+<footer>
+
+GBraz Finanças © 2026
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
